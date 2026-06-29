@@ -1,0 +1,4 @@
+*.tif
+*.vrt
+*.txt
+.DS_Store
